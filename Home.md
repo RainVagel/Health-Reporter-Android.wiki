@@ -1,0 +1,11 @@
+# Meetings
+* Client meetings
+    * First meeting `04.09.2016`
+* Team meetings
+    * First meeting `07.09.2016`
+
+# Project iterations
+* 1st iteration `Deadline 19th September`
+* 2nd iteration `Deadline 10th October`
+* 3rd iteration `Deadline 7th November`
+* 4th iteration `Deadline 5th December`
