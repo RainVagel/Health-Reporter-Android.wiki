@@ -2,7 +2,7 @@
 * Client meetings
     * [[First meeting|First client meeting]] `04.09.2016`
 * Team meetings
-    * First meeting `07.09.2016`
+    * [[First meeting|First team meeting]] `07.09.2016`
 
 # Project iterations
 * 1st iteration `Deadline 19th September`
