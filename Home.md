@@ -1,6 +1,6 @@
 # Meetings
 * Client meetings
-    * First meeting `04.09.2016`
+    * [[First meeting|First client meeting]] `04.09.2016`
 * Team meetings
     * First meeting `07.09.2016`
 
