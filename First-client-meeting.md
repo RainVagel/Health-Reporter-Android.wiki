@@ -1,5 +1,7 @@
 In attendance: Rain Vagel, Kaarel Sõrmus, Thomas Narbeshuber
+
 Held over Skype
+
 Duration: 1h 27min
 
 * Is there a currently existing database and other back-end systems in place?
