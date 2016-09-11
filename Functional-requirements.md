@@ -1,0 +1,33 @@
+1. The user has to be able to add a new client
+1. The user has to be able to delete a client
+1. The user has to be able to search clients
+1. The user has to be able to view client list
+1. The user has to be able to switch the ordering of the client list
+1. The user has to be able to create a new client group
+1. The user has to be able to delete a client group
+1. The user has to be able to search client groups
+1. The user has to be able to move clients into groups
+1. The user has to be able to remove clients from groups
+1. The user has to be able to move clients from one group to the next
+1. The user has to be able to create new categories
+1. The user has to be able to remove categories
+1. The user has to be able to search test categories
+1. The user has to be able to create a divider
+1. The user has to be able to remove a divider
+1. The user has to be able to move tests into a divider
+1. The user has to be able to remove tests from a divider
+1. The user has to be able to move tests between categories.
+1. The user has to be able to order tests in a category.
+1. The user has to be able to create new presets
+1. The user has to be able to delete presets
+1. The user has to be able to search presets
+1. The user has to be able to add tests to presets.
+1. The user has to be able to remove tests from presets.
+1. The user has to be able to evaluate test results
+1. The user has to be able to evaluate formula results
+1. The user has to be able to insert test results
+1. The user has to be able to change test results
+1. The user has to be able to view test results
+1. The user has to be able to search for tests
+1. The client has to be able to view their general appraisal results
+1. The client has to be able to view their detailed appraisal results
