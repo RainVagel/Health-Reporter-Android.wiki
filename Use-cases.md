@@ -1,6 +1,1 @@
-## Clients
-## Client groups
-## Presets
-## Dividers
-## Tests
-## Categorys
+## [Clients](https://github.com/RainVagel/Health-Reporter-Android/wiki/Clients)
