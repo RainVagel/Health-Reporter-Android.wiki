@@ -10,6 +10,10 @@
         * [[Functional requirements|Functional requirements]]
         * [[Non functional requirements|Non functional requirements]]
     * [[Project Plan|Project Plan]]
+    * Collaboration infrastructure
+        * [[Version Control System|Version Control System]] `TODO`
+        * [[Wiki|Wiki]] `TODO`
+        * [[Issue tracker|Issue tracker]] `TODO`
 * 2nd iteration `Deadline 10th October`
 * 3rd iteration `Deadline 7th November`
 * 4th iteration `Deadline 5th December`
