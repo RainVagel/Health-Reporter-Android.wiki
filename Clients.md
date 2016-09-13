@@ -1,6 +1,6 @@
-### Creating new client
-### Modifying client
-### Removing client
-### Viewing clients list
-### Changing clients ordering
-### Searching client
+### A. Creating new client
+### B. Modifying client
+### C. Removing client
+### D. Viewing clients list
+### E. Changing clients ordering
+### F. Searching client
