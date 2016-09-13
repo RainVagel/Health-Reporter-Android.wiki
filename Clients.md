@@ -1,4 +1,4 @@
-#### [[A. Creating new client|/Clients#a-creating-new-client-1]]
+#### [A. Creating new client](https://github.com/RainVagel/Health-Reporter-Android/wiki/Clients#a-creating-new-client-1)
 #### B. Modifying client
 #### C. Removing client
 #### D. Viewing clients list
