@@ -11,7 +11,8 @@
     * Requirements
         * [[Functional requirements|Functional requirements]]
         * [[Non functional requirements|Non functional requirements]]
-    * [[Use cases|Use cases]] `TODO`
+    * [[Use cases|Use cases]]
+        * [[Clients|Clients]]
     * [[Architecture|Architecture]] `TODO`
     * [[Project Plan|Project Plan]]
     * Collaboration infrastructure
