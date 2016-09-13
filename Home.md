@@ -11,7 +11,7 @@
     * Requirements
         * [[Functional requirements|Functional requirements]]
         * [[Non functional requirements|Non functional requirements]]
-    * [[Use cases|Use cases]]
+    * Use cases
         * [[Clients|Clients]]
         * [[Client Groups|Client-Groups]]
         * [[Presets|Presets]]
