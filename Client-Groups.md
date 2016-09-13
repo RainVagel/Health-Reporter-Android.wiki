@@ -1,6 +1,6 @@
-### Creating new client group
-### Modifying client group
-### Removing client group
-### Moving client into group
-### Removing client from group
-### Searching client group
+### A. Creating new client group
+### B. Modifying client group
+### C. Removing client group
+### D. Moving client into group
+### E. Removing client from group
+### F. Searching client group
