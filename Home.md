@@ -15,7 +15,7 @@
     * [[Architecture|Architecture]] `TODO`
     * [[Project Plan|Project Plan]]
     * Collaboration infrastructure
-        * [[Version Control System|Version Control System]] `TODO`
+        * [[Version Control System|Version Control System]]
         * [[Wiki|Wiki]] `TODO`
         * [[Issue tracker|Issue tracker]] `TODO`
 * 2nd iteration `Deadline 10th October`
