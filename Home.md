@@ -7,7 +7,7 @@
 
 # Project iterations
 * 1st iteration `Deadline 19th September`
-    * [[Project vision|Project vision]] `TODO`
+    * [[Project vision|Project vision]]
     * Requirements
         * [[Functional requirements|Functional requirements]]
         * [[Non functional requirements|Non functional requirements]]
