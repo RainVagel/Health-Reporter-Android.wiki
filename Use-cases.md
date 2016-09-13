@@ -1,4 +1,4 @@
-## [Clients](https://github.com/RainVagel/Health-Reporter-Android/wiki/Clients)
+## [Clients](https://github.com/RainVagel/Health-Reporter-Android/wiki/Use-cases/Clients)
 ## [Client Groups](https://github.com/RainVagel/Health-Reporter-Android/wiki/Client-Groups)
 ## [Presets](https://github.com/RainVagel/Health-Reporter-Android/wiki/Presets)
 ## [Dividers](https://github.com/RainVagel/Health-Reporter-Android/wiki/Dividers)
