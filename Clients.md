@@ -1,14 +1,14 @@
-*   [A. Creating new client](#a-creating-new-client)
-*   [B. Modifying client](#b-modifying-client)
-*   [C. Removing client](#c-removing-client)
-*   [D. Viewing clients list](#d-viewing-client-list)
+*   [A. Creating a new client](#a-creating-a-new-client)
+*   [B. Modifying a client](#b-modifying-a-client)
+*   [C. Removing a client](#c-removing-a-client)
+*   [D. Viewing clients' list](#d-viewing-clients-list)
 *   [E. Changing clients ordering](#e-changing-clients-ordering)
-*   [F. Searching client](#f-searching-client)
+*   [F. Searching for aclient](#f-searching-for-a-client)
 
 --
 
 
-#### A. Creating new client
+#### A. Creating a new client
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
 
@@ -24,7 +24,7 @@
 
 ___
  
-#### B. Modifying client
+#### B. Modifying a client
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
 
@@ -39,7 +39,7 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**      
 ___
 
-#### C. Removing client
+#### C. Removing a client
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
 
@@ -53,7 +53,7 @@ ___
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**    
 ___
-#### D. Viewing clients list
+#### D. Viewing clients' list
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
 
@@ -81,7 +81,7 @@ ___
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**  
 ___
-#### F. Searching client  
+#### F. Searching for a client  
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
 
@@ -94,6 +94,4 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;**Output**  
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**  
-___
-
 
