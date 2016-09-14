@@ -1,29 +1,99 @@
-*   [A. Creating new client](#create)
-*   [B. Modifying client](#modify)
-*   [C. Removing client](#remove)
-*   [D. Viewing clients list](#view)
-*   [E. Changing clients ordering](#change)
-*   [F. Searching client](#search)
+*   [A. Creating new client](#a-creating-new-client)
+*   [B. Modifying client](#b-modifying-client)
+*   [C. Removing client](#c-removing-client)
+*   [D. Viewing clients list](#d-viewing-client-list)
+*   [E. Changing clients ordering](#e-changing-clients-ordering)
+*   [F. Searching client](#f-searching-client)
+
+--
 
 
+#### A. Creating new client
 
-<h4 id="create">A. Creating new client</h4>
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
 
-    **Preconditions**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
+  
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
  
-    **Primary Actor**  
-
-    **Main success scenario**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Input** 
  
-<h4 id="modify">B. Modifying client</h4>  
+&nbsp;&nbsp;&nbsp;&nbsp;**Output**  
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**   
+
 ___
-<h4 id="remove">C. Removing client</h4>  
+ 
+#### B. Modifying client
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
+  
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
+ 
+&nbsp;&nbsp;&nbsp;&nbsp;**Input** 
+ 
+&nbsp;&nbsp;&nbsp;&nbsp;**Output**  
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**      
 ___
-<h4 id="view">D. Viewing clients list</h4>  
+
+#### C. Removing client
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
+  
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
+ 
+&nbsp;&nbsp;&nbsp;&nbsp;**Input** 
+ 
+&nbsp;&nbsp;&nbsp;&nbsp;**Output**  
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**    
 ___
-<h4 id="change">E. Changing clients ordering</h4>  
+#### D. Viewing clients list
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
+  
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
+ 
+&nbsp;&nbsp;&nbsp;&nbsp;**Input** 
+ 
+&nbsp;&nbsp;&nbsp;&nbsp;**Output**  
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**   
 ___
-<h4 id="search">F. Searching client</h4>  
+#### E. Changing clients ordering
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
+  
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
+ 
+&nbsp;&nbsp;&nbsp;&nbsp;**Input** 
+ 
+&nbsp;&nbsp;&nbsp;&nbsp;**Output**  
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**  
+___
+#### F. Searching client  
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
+  
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
+ 
+&nbsp;&nbsp;&nbsp;&nbsp;**Input** 
+ 
+&nbsp;&nbsp;&nbsp;&nbsp;**Output**  
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**  
 ___
 
 
