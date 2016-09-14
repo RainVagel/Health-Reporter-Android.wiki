@@ -1,6 +1,6 @@
 In attendance: Rain Vagel, Kaarel Sõrmus, Cornelia Efros, Karl Lubja, Thomas Narbeshuber
 
-Held over skype
+Held over Skype
 
 Duration: 53min 47s
 
