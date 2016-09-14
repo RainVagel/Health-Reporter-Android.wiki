@@ -1,5 +1,5 @@
 [A. Creating a new divider](#a-creating-a-new-divider)  
-[B. Removing a divider](#d-viewing-clients-list)  
+[B. Removing a divider](#b-removing-a-divider)  
 [C. Moving a test into a divider](#c-moving-a-test-into-a-divider)  
 [D. Removing a test from a divider](#d-removing-a-test-from-a-divider)  
 
