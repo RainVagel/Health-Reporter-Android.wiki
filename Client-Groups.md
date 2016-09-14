@@ -1,9 +1,9 @@
-*   [A. Creating a new client group](#a-creating-a-new-client-group)
-*   [B. Modifying a client group](#b-modifying-a-client-group)
-*   [C. Removing a client group](#c-removing-a-client-group)
-*   [D. Moving client into a group](#d-moving-client-into-a-group)
-*   [E. Removing client from a group](#e-removing-client-from-a-group)
-*   [F. Searching for a client group](#f-searching-for-a-client-group)
+[A. Creating a new client group](#a-creating-a-new-client-group)  
+[B. Modifying a client group](#b-modifying-a-client-group)  
+[C. Removing a client group](#c-removing-a-client-group)  
+[D. Moving client into a group](#d-moving-client-into-a-group)    
+[E. Removing client from a group](#e-removing-client-from-a-group)  
+[F. Searching for a client group](#f-searching-for-a-client-group)  
 
 --
 
