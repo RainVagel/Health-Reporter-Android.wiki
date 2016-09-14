@@ -1,35 +1,29 @@
-#### [A. Creating new client](https://github.com/RainVagel/Health-Reporter-Android/wiki/Clients#a-creating-new-client-1)
-#### [B. Modifying client](https://github.com/RainVagel/Health-Reporter-Android/wiki/Clients#b-modifying-client-1)
-#### [C. Removing client](https://github.com/RainVagel/Health-Reporter-Android/wiki/Clients#c-removing client-1)
-#### [D. Viewing clients list](https://github.com/RainVagel/Health-Reporter-Android/wiki/Clients#d-viewing-clients-list-1)
-#### [E. Changing clients ordering](https://github.com/RainVagel/Health-Reporter-Android/wiki/Clients#e-changing-clients-ordering-1)
-#### [F. Searching client](https://github.com/RainVagel/Health-Reporter-Android/wiki/Clients#f-searching-client-1)
-
-___
-#### A. Creating new client  
+*   [A. Creating new client](#create)
+*   [B. Modifying client](#modify)
+*   [C. Removing client](#remove)
+*   [D. Viewing clients list](#view)
+*   [E. Changing clients ordering](#change)
+*   [F. Searching client](#search)
 
 
-**Preconditions**  
+
+<h4 id="create">A. Creating new client</h4>
+
+    **Preconditions**  
  
-**Primary Actor**  
+    **Primary Actor**  
 
-**Main success scenario**  
-1.  
-2.  
-3.  
-4.  
-
+    **Main success scenario**  
  
+<h4 id="modify">B. Modifying client</h4>  
 ___
-#### B. Modifying client
+<h4 id="remove">C. Removing client</h4>  
 ___
-#### C. Removing client
+<h4 id="view">D. Viewing clients list</h4>  
 ___
-#### D. Viewing clients list
+<h4 id="change">E. Changing clients ordering</h4>  
 ___
-#### E. Changing clients ordering
+<h4 id="search">F. Searching client</h4>  
 ___
-#### F. Searching client
-
 
 
