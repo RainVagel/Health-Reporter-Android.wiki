@@ -11,14 +11,7 @@
     * Requirements
         * [[Functional requirements|Functional requirements]]
         * [[Non functional requirements|Non functional requirements]]
-    * [[Use cases|Use cases]]
-        * [[Clients|Clients]]
-        * [[Client Groups|Client-Groups]]
-        * [[Presets|Presets]]
-        * [[Dividers|Dividers]]
-        * [[Tests|Tests]]
-        * [[Categories|Categories]]
-        * [[Formulas|Formulas]]
+    * [[Use cases|Use cases]]  
     * [[Architecture|Architecture]] `TODO`
     * [[Project Plan|Project Plan]]
     * Collaboration infrastructure
