@@ -1,9 +1,9 @@
-*   [A. Creating a new client](#a-creating-a-new-client)
-*   [B. Modifying a client](#b-modifying-a-client)
-*   [C. Removing a client](#c-removing-a-client)
-*   [D. Viewing clients' list](#d-viewing-clients-list)
-*   [E. Changing clients ordering](#e-changing-clients-ordering)
-*   [F. Searching for aclient](#f-searching-for-a-client)
+[A. Creating a new client](#a-creating-a-new-client)  
+[B. Modifying a client](#b-modifying-a-client)  
+[C. Removing a client](#c-removing-a-client)  
+[D. Viewing clients' list](#d-viewing-clients-list)  
+[E. Changing clients ordering](#e-changing-clients-ordering)  
+[F. Searching for aclient](#f-searching-for-a-client)  
 
 --
 
