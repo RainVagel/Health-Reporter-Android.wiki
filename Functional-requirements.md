@@ -14,33 +14,33 @@
 * The user has to be able to move clients from one group to the next
 
 ### CATEGORIES
-* 1. The user has to be able to create new categories
-* 1. The user has to be able to remove categories
-* 1. The user has to be able to search test categories
-* 1. The user has to be able to move tests between categories.
-* 1. The user has to be able to order tests in a category.
+* The user has to be able to create new categories
+* The user has to be able to remove categories
+* The user has to be able to search test categories
+* The user has to be able to move tests between categories.
+* The user has to be able to order tests in a category.
 
 ### DIVIDERS
-1. The user has to be able to create a divider
-1. The user has to be able to remove a divider
-1. The user has to be able to move tests into a divider
-1. The user has to be able to remove tests from a divider
+* The user has to be able to create a divider
+* The user has to be able to remove a divider
+* The user has to be able to move tests into a divider
+* The user has to be able to remove tests from a divider
 
 ### PRESETS
-1. The user has to be able to create new presets
-1. The user has to be able to delete presets
-1. The user has to be able to search presets
-1. The user has to be able to add tests to presets.
-1. The user has to be able to remove tests from presets.
+* The user has to be able to create new presets
+* The user has to be able to delete presets
+* The user has to be able to search presets
+* The user has to be able to add tests to presets.
+* The user has to be able to remove tests from presets.
 
 ### TEST RESULT
-1. The user has to be able to evaluate test results
-1. The user has to be able to evaluate formula results
-1. The user has to be able to insert test results
-1. The user has to be able to change test results
-1. The user has to be able to view test results
-1. The user has to be able to search for tests
+* The user has to be able to evaluate test results
+* The user has to be able to evaluate formula results
+* The user has to be able to insert test results
+* The user has to be able to change test results
+* The user has to be able to view test results
+* The user has to be able to search for tests
 
 ### APPRAISAL RESULTS
-1. The client has to be able to view their general appraisal results
-1. The client has to be able to view their detailed appraisal results
+* The client has to be able to view their general appraisal results
+* The client has to be able to view their detailed appraisal results
