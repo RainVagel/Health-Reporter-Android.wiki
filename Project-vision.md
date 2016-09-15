@@ -1,5 +1,5 @@
 Our team will be building a companion Android application for a PC program. This means that it is a small piece of a very big medical IT system, which is used to gather and organize tests and test results on patients which will then be used to generate PDF reports. The system has two users, a health professional and the health professional's patients.
 
-Our customer has a much easier and less sophisticated version of a similar system, but this would add many new features and options. One of them being the Android application that our team will be building. The app would allow a health profession to easily manage their patients and view/update/delete/add test results. The patient themselves can also use the app to view their test results.
+Our customer has a much easier and less sophisticated version of a similar system, but our solution would add many new features and options. One of them being the Android application that our team will be building. The app would allow the health professionals to easily manage their patients and view/update/delete/add test results. Patients themselves can also use the app to view their test results.
 
 Since this service is meant to be sold to institutions as a package, it aims to make managing patients and their different test results easier for organizations all over the world.
