@@ -22,7 +22,7 @@ User has to be able to:
 *  Remove category within 3 steps.
 
 ### DIVIDER
-* User has to be able to:
+User has to be able to:
 * Create a new divider within 4 steps.
 
 ### FORMULA
