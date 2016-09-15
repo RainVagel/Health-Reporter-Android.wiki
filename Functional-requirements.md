@@ -1,24 +1,24 @@
 ### CLIENT
- The user has to be able to add a new client
- The user has to be able to delete a client
- The user has to be able to search clients
- The user has to be able to view client list
- The user has to be able to switch the ordering of the client list
+*  The user has to be able to add a new client
+*  The user has to be able to delete a client
+*  The user has to be able to search clients
+*  The user has to be able to view client list
+*  The user has to be able to switch the ordering of the client list
 
 ### CLIENT GROUP
-1. The user has to be able to create a new client group
-1. The user has to be able to delete a client group
-1. The user has to be able to search client groups
-1. The user has to be able to move clients into groups
-1. The user has to be able to remove clients from groups
-1. The user has to be able to move clients from one group to the next
+* The user has to be able to create a new client group
+* The user has to be able to delete a client group
+* The user has to be able to search client groups
+* The user has to be able to move clients into groups
+* The user has to be able to remove clients from groups
+* The user has to be able to move clients from one group to the next
 
 ### CATEGORIES
-1. The user has to be able to create new categories
-1. The user has to be able to remove categories
-1. The user has to be able to search test categories
-1. The user has to be able to move tests between categories.
-1. The user has to be able to order tests in a category.
+* 1. The user has to be able to create new categories
+* 1. The user has to be able to remove categories
+* 1. The user has to be able to search test categories
+* 1. The user has to be able to move tests between categories.
+* 1. The user has to be able to order tests in a category.
 
 ### DIVIDERS
 1. The user has to be able to create a divider
