@@ -1,9 +1,10 @@
 ### CLIENT
-*  The user has to be able to add a new client
-*  The user has to be able to delete a client
-*  The user has to be able to search clients
-*  The user has to be able to view client list
-*  The user has to be able to switch the ordering of the client list
+User has to be able to:
+*  Add a new client
+*  Delete a client
+*  Search for clients
+*  View client list
+*  Order the client list
 
 ### CLIENT GROUP
 * The user has to be able to create a new client group
