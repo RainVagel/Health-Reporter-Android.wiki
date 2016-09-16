@@ -12,7 +12,7 @@
         * [[Functional requirements|Functional requirements]]
         * [[Non functional requirements|Non functional requirements]]
     * [[Use cases|Use cases]]  
-    * [[Architecture|Architecture]] `TODO`
+    * [[Architecture|Architecture]]
     * [[Project Plan|Project Plan]]
     * Collaboration infrastructure
         * [[Version Control System|Version Control System]]
