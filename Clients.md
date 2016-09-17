@@ -20,7 +20,7 @@
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Output**  - New client has been created
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario** - 1) User goes to main. 2) Presses the plus button in the south-east corner. 3) User enters client data. 4) User presses "Done"
+&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario** - 1. 1) User goes to main. 2) Presses the plus button in the south-east corner. 3) User enters client data. 4) User presses "Done"
 
 ___
  
