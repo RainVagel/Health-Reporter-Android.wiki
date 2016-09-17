@@ -1,1 +1,1 @@
-![Main page](http://imgur.com/9INcrGu)
+![Main page](http://imgur.com/2AFF09o)
