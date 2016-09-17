@@ -22,7 +22,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario** - 
 
-1.  User goes to main. 
+1.  User goes to main screen. 
 
 1. Presses the plus button in the south-east corner. 
 
