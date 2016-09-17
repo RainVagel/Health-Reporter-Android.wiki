@@ -10,84 +10,84 @@
 
 #### A. Creating a new client
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  - Create a new client.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor** - User
   
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions** - User must be logged in
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Input** 
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Output**  
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**   
+&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario** - New client has been created 
 
 ___
  
 #### B. Modifying a client
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  - Edit clients data.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  - User
   
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  - User is logged in and has an existing client.
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Input** 
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Output**  
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**      
+&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**   - Clients' personal data has been updated.   
 ___
 
 #### C. Removing a client
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  - Remove a client
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  - User
   
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  - Logged in and has an existing client.
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Input** 
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Output**  
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**    
+&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**    - Client has been removed.
 ___
 #### D. Viewing clients' list
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  - See a list of clients
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  - User
   
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  - User is logged in.
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Input** 
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Output**  
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**   
+&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**   - Client list is displayed
 ___
 #### E. Changing clients ordering
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  - Change the order of the clients
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  - User
   
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  - User is logged in and has more than one client
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Input** 
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Output**  
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**  -
 ___
 #### F. Searching for a client  
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  - Find a client in the clients' list
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  - User
   
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  - User is logged in and has a client.
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Input** 
  
