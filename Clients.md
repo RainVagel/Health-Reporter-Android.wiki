@@ -54,7 +54,7 @@ ___
 
 2. User updates clients' necessary data fields. 
 
-2. user presses "Done" button.
+2. User presses "Done" button.
 ___
 
 #### C. Removing a client
@@ -94,7 +94,9 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;**Output**  - User sees the clients' list.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**   - 
+
 4. User goes to the main screen.
+
 4. Client list is then displayed.
 ___
 #### E. Changing clients ordering
