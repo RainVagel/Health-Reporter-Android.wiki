@@ -8,6 +8,8 @@
 User has to be able to:
 *  Add a new client
 *  Remove a client
+*  Edit a client 
+*  View client's data
 *  Search for clients
 *  View client list
 *  Order the client list
