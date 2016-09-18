@@ -1,4 +1,19 @@
-* **Roles** `TODO`
+* **Roles**
+    * **Rain Vagel**
+        * Role: Project manager
+        * Responsibilities: Full stack development, project management, database constructing and management, wiki management, architectural decisions.
+
+    * **Cornelia Efros**
+        * Role: Head of testing
+        * Responsibilities: Development and preparation of test cases, defect reporting, running manual and automated tests, wiki management.
+
+    * **Kaarel Sõrmus**
+        * Role: Head of front-end development
+        * Responsibilities: Back- and front-end development, visual and graphical design, animations.
+
+    * **Karl Lubja**
+        * Role: Back-end developer
+        * Responsibilities: Functionality development, defect reporting.
 
 * **Means of communication.** 
 
