@@ -109,7 +109,11 @@ ___
 
 2. User finds the group where the Client is to be added and taps the "pencil icon".
 
-3. 
+3. User presses the "+" icon on the bottom right corner of the screen.
+
+4. User selects Client to be added to the Group and presses "Done".
+
+5. Client is added to the group.
 
 ___
 #### E. Removing client from a group
