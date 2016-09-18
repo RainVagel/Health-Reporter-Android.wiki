@@ -44,8 +44,13 @@
     * We gather feedback from the customer through frequent meetings or email conversation.
     * A task is considered done when the issue in the issue tracker has been closed.
 
-* **Scope** You have created the list of all tasks you currently foresee need to be delivered in order to complete the project. Tasks are planned into iterations or given priorities, assigned to person responsible and contain initial estimation about the amount of work involved. The descriptions of the tasks in the project plan is understandable. `TODO`
+* **Scope** 
+    * **2nd iteration**
+        * For the end of the 2nd iterations we want to be finished with these tasks:
+            * Functional client activity
+            * Functional test results under a client without detailed view of test results
+            * Functional database that would feed clients and test results to the application
+            * Functional categories activity
+            * Continuous integration platform is running
 
-* **2nd iteration tasks detailed in project plan** `TODO`
-
-The tasks in the second iteration are defined at the proper level of granularity (90% of tasks take less than 16 hours, no task is larger than 40 hours). `Comment`
+* 2nd iteration tasks can be viewed [here](https://github.com/RainVagel/Health-Reporter-Android/issues)
