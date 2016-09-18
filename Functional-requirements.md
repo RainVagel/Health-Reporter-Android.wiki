@@ -57,6 +57,7 @@ User has to be able to:
 ### TEST
 User has to be able to:
 * Search for tests
+* Add a test to a client
 
 ### APPRAISAL RESULT
 User has to be able to:
