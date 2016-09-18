@@ -21,6 +21,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;**Output**  A group that contains clients selected before.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**   
+
 1. User goes to the main screen.
 
 2. Opens the groups view.
@@ -34,72 +35,126 @@ ___
  
 #### B. Modifying a client group
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  Editing a client group.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  User
   
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  User is logged in and has atleast one existing client group.
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Input** 
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Output**  
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**      
+1. Client group has been changed
+
+2. Client group size has increased/decreased.
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**  
+
+1. User navigates to the main screen and Groups view.
+
+2. User finds the group that (s)he wishes to modify.
+
+3. Presses the "pencil icon" behind the group's name.
+
+4. User makes appropriate changes to the clients in the group and/or changes the group name.
+
+5. User presses "Done" button.
 ___
 
 #### C. Removing a client group
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  Removing a client group.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  User
   
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  User is logged in and has atleast one existing group.
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Input** 
  
-&nbsp;&nbsp;&nbsp;&nbsp;**Output**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Output**  Number of client groups has decreased by one.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**    
+
+1. User navigates to the main screen and Groups view.
+
+2. User finds the group that (s)he wishes to delete.
+
+3. User presses the "pencil icon" behind the group's name.
+
+4. User presses "Delete" button.
+
+5. User presses "Yes" button on the confirm window.
+
 ___
 #### D. Moving client into a group
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  Adding a client to a group.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  User
   
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  User is logged in and has atleast one existing group.
  
-&nbsp;&nbsp;&nbsp;&nbsp;**Input** 
- 
-&nbsp;&nbsp;&nbsp;&nbsp;**Output**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Input**
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**   
+1. Client to be added
+
+2. Group where the Client is to be added.
+ 
+&nbsp;&nbsp;&nbsp;&nbsp;**Output**  Said Client is added to wished group
+
+&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**  
+
+1. User navigates to the main screen and Groups view.
+
+2. User finds the group where the Client is to be added and taps the "pencil icon".
+
+3. 
+
 ___
 #### E. Removing client from a group
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  Removinga client from a group
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  User
   
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  User is logged in and has atleast one existing group.
  
-&nbsp;&nbsp;&nbsp;&nbsp;**Input** 
+&nbsp;&nbsp;&nbsp;&nbsp;**Input** Certain Client to be removed.
  
-&nbsp;&nbsp;&nbsp;&nbsp;**Output**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Output**  Group size is decreased by one.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario** 
+
+1. User navigates to the main screen and Groups view.
+
+2. User finds the group where the Client is to be added and taps the "pencil icon".
+
+3. User finds the desired Client and presses the "pencil icon" behind the Client's name.
+
+4. User presses "Delete" button.
+
+5. User presses "Yes" button on the confirmation window.
 ___
 #### F. Searching for a client group
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective** Finding a desired group in a list of groups. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  User
   
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  User is logged in and has atleast one existing group.
  
-&nbsp;&nbsp;&nbsp;&nbsp;**Input** 
+&nbsp;&nbsp;&nbsp;&nbsp;**Input** Search parameters
  
-&nbsp;&nbsp;&nbsp;&nbsp;**Output**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Output**  Client groups that match the search parameters.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**  
+
+1. User goes to the main screen and Groups view.
+
+2. User presses on the search bar which is above the Groups list.
+
+3. User writes the name of the desired client group.
+
+4. User has found the Group successfully on the client groups list.
 
