@@ -11,3 +11,5 @@ These are our different architectural decisions concerning this application.
 * **Espresso** - We will be using espresso to create automated UI tests for the application.
 
 * **jUnit** - jUnit will be used to make unit tests.
+
+* **Codecov** - Codecov will be used to generate code coverage reports. [Read more](https://codecov.io)
