@@ -1,5 +1,6 @@
 [[Home|home]]  
 [[Project Vision|Project Vision]]  
+[[Wireframe|Wireframe]]  
 [[1st Iteration|1st Iteration]]  
 [[2nd Iteration|2nd Iteration]]  
 [[3rd Iteration|3rd Iteration]]  
