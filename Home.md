@@ -2,6 +2,7 @@
 * Client meetings
     * [[First meeting|First client meeting]] `04.09.2016`
     * [[Second meeting|Second client meeting]] `11.09.2016`
+    * [[Third meeting|Third client meeting]] `19.09.2016`
 * Team meetings
     * [[First meeting|First team meeting]] `07.09.2016`
 
