@@ -1,4 +1,4 @@
 ![MAIN](http://i.imgur.com/RROz7Ol.png)
 
-Main page for choosing a desired client -> Picking a category activity       
+There are three different views. From left to right - ClientActivity, CategoryActivity and Test Activity.    
 
