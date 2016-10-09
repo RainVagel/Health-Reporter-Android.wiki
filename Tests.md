@@ -9,13 +9,13 @@
 
 #### A. Inserting a new test result
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  - Entering a new test result under a client.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  - User
   
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  - User is logged in and has existing clients.
  
-&nbsp;&nbsp;&nbsp;&nbsp;**Input** 
+&nbsp;&nbsp;&nbsp;&nbsp;**Input** - 
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Output**  
 
