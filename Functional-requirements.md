@@ -23,7 +23,7 @@ User has to be able to:
 * Remove clients from groups
 * Move clients between groups
 
-### 5. PRESET
+### 3. PRESET
 User has to be able to:
 * Create a new preset
 * Remove a preset
@@ -39,15 +39,15 @@ User has to be able to:
 * Change test results
 * View test results
 
-### 7. TEST
+### 4. TEST
 User has to be able to:
 * Search for tests
 * Add a test to a client
 
-### 8. APPRAISAL RESULT
+### 5. APPRAISAL RESULT
 User has to be able to:
 * View their general appraisal results
 * View their detailed appraisal results
 
-### 9. SYNCHRONIZATION
+### 6. SYNCHRONIZATION
 The application must be able to synchronize with a central database over an internet connection. The synchronization        time will be chosen by our client. When something is synchronized, it must store a timestamp in a table which states when it was last synchronized. The local database can be modified without an internet connection.
