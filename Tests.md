@@ -23,7 +23,7 @@
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Output**  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. New entry is made in the appraisal_tests table and new test result is displayed in the TestActivity.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. New entry is made in the appraisal_tests table and new test result is &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; displayed in the TestActivity.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**   
 
@@ -44,7 +44,7 @@ ___
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  - User
   
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  - User is logged in and has existing clients who themselves have existing test results.
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  - User is logged in and has existing clients who themselves have existing test &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;   results.
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Input**
 
@@ -64,7 +64,8 @@ ___
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4. User presses on the value of the result
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5. A new window opens where user enters up to date data and presses done button.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5. A new window opens where user enters up to date data and presses done &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    button.
+___
 
 #### C. Viewing a test result
 
