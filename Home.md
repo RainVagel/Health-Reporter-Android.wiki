@@ -15,6 +15,7 @@
     * [[Use cases|Use cases]]  
     * [[Architecture|Architecture]]
     * [[Project Plan|Project Plan]]
+    * [[Scope|Scope]]
     * Collaboration infrastructure
         * [[Version Control System|Version Control System]]
     * [[Wireframe|Wireframe]]
