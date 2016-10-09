@@ -23,7 +23,7 @@
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Output**  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. New entry is made in the appraisal_tests table and new test result is  displayed in the TestActivity.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. New entry is made in the appraisal_tests table and new test result is  displayed in the &nbsp; TestActivity.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**   
 
