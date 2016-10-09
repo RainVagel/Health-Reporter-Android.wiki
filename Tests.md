@@ -23,7 +23,7 @@
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Output**  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. New entry is made in the appraisal_tests table and new test result is  displayed in the &nbsp; TestActivity.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. New entry is made in the appraisal_tests table and new test result is  displayed in the TestActivity.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**   
 
@@ -69,56 +69,51 @@ ___
 
 #### C. Viewing a test result
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  - Viewing a test result
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor** - User or Client
   
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
- 
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions** 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. User has existing clients with existing test results.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. Client has existing tests with test results.
+
 &nbsp;&nbsp;&nbsp;&nbsp;**Input** 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. Test to be viewed.
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Output**  
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. Test results
+
 &nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario** 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. Client logs in
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. Client selects category
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3. Client presses on test name to see current and previous results. 
 ___
+
 #### D. Evaluating a test result  
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  - Give worded description of a test result.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  - User
   
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  - User has existing clients with test results.
  
-&nbsp;&nbsp;&nbsp;&nbsp;**Input** 
+&nbsp;&nbsp;&nbsp;&nbsp;**Input** - Evaluation
  
-&nbsp;&nbsp;&nbsp;&nbsp;**Output**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Output**  - Users evaluation of the test result.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario** 
-___
-#### E. Ordering a test in a category   
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. User navigates to the client's test results activity.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
-  
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
- 
-&nbsp;&nbsp;&nbsp;&nbsp;**Input** 
- 
-&nbsp;&nbsp;&nbsp;&nbsp;**Output**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. User click on the test that he/she wishes to evaluate.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario** 
-___
-#### F. Moving a test to another category   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3. On the bottom screen a text box appears and users taps it.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
-
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
-  
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
- 
-&nbsp;&nbsp;&nbsp;&nbsp;**Input** 
- 
-&nbsp;&nbsp;&nbsp;&nbsp;**Output**  
-
-&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario** 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4. User is directed to a new activity where user enters evaluation and presses Done.
