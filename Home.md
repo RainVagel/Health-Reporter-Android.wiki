@@ -20,5 +20,6 @@
     * [[Wireframe|Wireframe]]
 * 2nd iteration `Deadline 10th October`
     * [[Getting the App|Getting the App]]
+    * [[Scope|Scope]]
 * 3rd iteration `Deadline 7th November`
 * 4th iteration `Deadline 5th December`
