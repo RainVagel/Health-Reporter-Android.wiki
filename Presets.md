@@ -1,82 +1,26 @@
-[A. Creating a new preset](#a-creating-a-new-preset)  
-[B. Modifying a preset](#b-modifying-a-preset)  
-[C. Removing a preset](#c-removing-a-preset)  
-[D. Adding a test to a preset](#d-adding-a-test-to-a-preset)  
-[E. Removing a test from a preset](#e-removing-a-test-from-a-preset)  
+[A. Searching for apreset](#a-searching-for-a-preset)  
 
 --
 
-#### A. Creating a new preset
+#### A. Searching for a preset
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective** - Finding a preset matching search parameters.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
-
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor** - User
   
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions** - User has existing clients.
  
-&nbsp;&nbsp;&nbsp;&nbsp;**Input** 
+&nbsp;&nbsp;&nbsp;&nbsp;**Input** - Search parameters, client, apprasier and date.
  
-&nbsp;&nbsp;&nbsp;&nbsp;**Output**  
+&nbsp;&nbsp;&nbsp;&nbsp;**Output** - Presets that match the search parameters.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**   
-___
+&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario** 
 
-#### B. Modifying a preset
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1. User navigates to the client's category activity.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. Presses the add button.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
-  
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
- 
-&nbsp;&nbsp;&nbsp;&nbsp;**Input** 
- 
-&nbsp;&nbsp;&nbsp;&nbsp;**Output**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3. Enters appraiser and date after which user is directed to selecting presets/tests.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**   
-___
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4. User presses search button and enters search parameters.
 
-#### C. Removing a preset
-
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
-
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
-  
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
- 
-&nbsp;&nbsp;&nbsp;&nbsp;**Input** 
- 
-&nbsp;&nbsp;&nbsp;&nbsp;**Output**  
-
-&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**   
-
-___
-
-#### D. Adding a test to a preset
-
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
-
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
-  
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
- 
-&nbsp;&nbsp;&nbsp;&nbsp;**Input** 
- 
-&nbsp;&nbsp;&nbsp;&nbsp;**Output**  
-
-&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**   
-
-___
-#### E. Removing a test from a preset
-
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  
-
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  
-  
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  
- 
-&nbsp;&nbsp;&nbsp;&nbsp;**Input** 
- 
-&nbsp;&nbsp;&nbsp;&nbsp;**Output**  
-
-&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 5. User is shown presets that matches parameters.
