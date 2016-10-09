@@ -13,6 +13,7 @@
         * Drill-down in test results
         * All use cases have been covered
         * GreenhouseCI can automatically test the application
+        * Completed lifecycle management
     * 3rd iteration tasks can be viewed [here](https://github.com/RainVagel/Health-Reporter-Android/issues)
 * **4rd iteration**
     * The application is stress tested
