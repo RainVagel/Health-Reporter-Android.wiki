@@ -41,7 +41,7 @@ ___
   
 &nbsp;&nbsp;&nbsp;&nbsp;**Preconditions** - User is logged in and has atleast one existing client group.
  
-&nbsp;&nbsp;&nbsp;&nbsp;**Input** Client group
+&nbsp;&nbsp;&nbsp;&nbsp;**Input** - Client group
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Output**  
 
