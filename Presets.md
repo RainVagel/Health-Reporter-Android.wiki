@@ -1,4 +1,4 @@
-[A. Searching for apreset](#a-searching-for-a-preset)  
+[A. Searching for a preset](#a-searching-for-a-preset)  
 
 --
 
