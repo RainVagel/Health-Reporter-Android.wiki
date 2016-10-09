@@ -58,9 +58,10 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5. Updates fields to be changed.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6. Presses done.
+
 ___
 
-#### C. Removing a client
+ #### C. Removing a client
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective**  - Remove a client
 
@@ -83,6 +84,7 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4. User presses Delete in the pop-up window.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5. User presses "Yes" button in the confirmation window.
+
 ___
 
 #### D. Viewing client's data
@@ -108,6 +110,7 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4. New window appears with client's personal data.
 
 __
+
 #### E. Viewing clients' list
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective**  - See a list of clients
@@ -125,7 +128,9 @@ __
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. User goes to the main screen.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Client list is then displayed.
+
 ___
+
 #### F. Changing clients ordering
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective**  - Change the order of the clients
@@ -147,7 +152,9 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. User presses reorder button on the top of the screen.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4. Client list is reordered.
+
 ___
+
 #### G. Searching for a client  
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective**  - Find a client in the clients' list
