@@ -43,14 +43,3 @@
     * Our goal is to have something new to show to the customer after each milestone. This means that the milestone must be completed 100% and there can be no current open issues under that milestone.
     * We gather feedback from the customer through frequent meetings or email conversation.
     * A task is considered done when the issue in the issue tracker has been closed.
-
-* **Scope** 
-    * **2nd iteration**
-        * For the end of the 2nd iterations we want to be finished with these tasks:
-            * Functional client activity
-            * Functional test results under a client without detailed view of test results
-            * Functional database that would feed clients and test results to the application
-            * Functional categories activity
-            * Continuous integration platform is running
-
-* 2nd iteration tasks can be viewed [here](https://github.com/RainVagel/Health-Reporter-Android/issues)
