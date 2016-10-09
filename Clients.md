@@ -51,11 +51,13 @@ ___
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. User finds the client he wants to modify.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Presses the "pencil icon" behind the clients' name.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. Makes a long press on the client's name.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4. User updates clients' necessary data fields. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4. Chooses edit in the pop-up window.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5. User presses "Done" button.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5. Updates fields to be changed.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6. Presses done.
 ___
 
 #### C. Removing a client
@@ -66,7 +68,7 @@ ___
   
 &nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  - Logged in and has an existing client.
  
-&nbsp;&nbsp;&nbsp;&nbsp;**Input**  - 
+&nbsp;&nbsp;&nbsp;&nbsp;**Input**  - Client to be removed.
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Output**  - User removes client successfully.
 
@@ -76,11 +78,11 @@ ___
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. User finds the client he wants to delete.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. User presses the "pencil icon" behind the clients' name.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. User makes a long press on the client's name and a pop-up appears.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4. User presses "Delete" button. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4. User presses Delete in the pop-up window.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5. User presses "Yes" button on the confirmation window.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5. User presses "Yes" button in the confirmation window.
 ___
 
 #### D. Viewing client's data
@@ -91,17 +93,19 @@ ___
   
 &nbsp;&nbsp;&nbsp;&nbsp;**Preconditions** - User must be logged in
  
-&nbsp;&nbsp;&nbsp;&nbsp;**Input** - Client's list
+&nbsp;&nbsp;&nbsp;&nbsp;**Input** - Client
  
-&nbsp;&nbsp;&nbsp;&nbsp;**Output**  - 
+&nbsp;&nbsp;&nbsp;&nbsp;**Output**  - Client data
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario** - 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. User goes to main screen. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Presses on the client's name who's data he wishes to see. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. User makes a long press on the client's name and a pop-up appears. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. New screen opens up with client's data.   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. User chooses view client information in the pop-up.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4. New window appears with client's personal data.
 
 __
 #### E. Viewing clients' list
@@ -112,7 +116,7 @@ __
   
 &nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  - User is logged in.
  
-&nbsp;&nbsp;&nbsp;&nbsp;**Input** - 
+&nbsp;&nbsp;&nbsp;&nbsp;**Input** - Clients' list
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Output**  - User sees the clients' list.
 
@@ -132,7 +136,7 @@ ___
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Input** - Clients' list
  
-&nbsp;&nbsp;&nbsp;&nbsp;**Output**  - Client ordering in the clients' list has been changed.
+&nbsp;&nbsp;&nbsp;&nbsp;**Output**  - Client ordering in the clients' list has been changed to descending or ascending.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**  -
 
@@ -140,14 +144,9 @@ ___
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. Clients' list is then displayed.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. User finds the desired client he wants to reorder.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. User presses reorder button on the top of the screen.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4. User holds a finger on "4 lines icon" before the name.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5. User drags the client up or down the list.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6. Client list has been reordered.
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4. Client list is reordered.
 ___
 #### G. Searching for a client  
 
@@ -157,7 +156,7 @@ ___
   
 &nbsp;&nbsp;&nbsp;&nbsp;**Preconditions**  - User is logged in and has a client.
  
-&nbsp;&nbsp;&nbsp;&nbsp;**Input**  - Clients' name
+&nbsp;&nbsp;&nbsp;&nbsp;**Input**  - Client's name
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Output**  - Clients that matched the search parameters
 
