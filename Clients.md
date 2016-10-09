@@ -35,7 +35,7 @@ ___
  
 #### B. Modifying a client
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  - Edit clients' data.
+&nbsp;&nbsp;&nbsp;&nbsp;**Objective**  - Edit client's data.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  - User
   
