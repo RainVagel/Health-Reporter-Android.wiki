@@ -25,11 +25,8 @@ User has to be able to:
 
 ### 3. PRESET
 User has to be able to:
-* Create a new preset
-* Remove a preset
 * Search for a preset
-* Add tests to presets
-* Remove tests from presets
+
 
 ### 4. TEST RESULT
 User has to be able to:
