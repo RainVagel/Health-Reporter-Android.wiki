@@ -1,2 +1,2 @@
 ### Main Page
-![MainPage](http://imgur.com/RROz7Ol)
+![MainPage](http://i.imgur.com/RROz7Ol.png)
