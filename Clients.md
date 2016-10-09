@@ -61,7 +61,7 @@ ___
 
 ___
 
- #### C. Removing a client
+#### C. Removing a client
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective**  - Remove a client
 
@@ -109,7 +109,7 @@ ___
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4. New window appears with client's personal data.
 
-__
+___
 
 #### E. Viewing clients' list
 
