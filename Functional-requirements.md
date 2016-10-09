@@ -31,7 +31,7 @@ User has to be able to:
 * Add tests to presets
 * Remove tests from presets
 
-### 6. TEST RESULT
+### 4. TEST RESULT
 User has to be able to:
 * Evaluate test results
 * Evaluate formula results
@@ -39,15 +39,15 @@ User has to be able to:
 * Change test results
 * View test results
 
-### 4. TEST
+### 5. TEST
 User has to be able to:
 * Search for tests
 * Add a test to a client
 
-### 5. APPRAISAL RESULT
+### 6. APPRAISAL RESULT
 User has to be able to:
 * View their general appraisal results
 * View their detailed appraisal results
 
-### 6. SYNCHRONIZATION
+### 7. SYNCHRONIZATION
 The application must be able to synchronize with a central database over an internet connection. The synchronization        time will be chosen by our client. When something is synchronized, it must store a timestamp in a table which states when it was last synchronized. The local database can be modified without an internet connection.
