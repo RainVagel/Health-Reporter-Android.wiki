@@ -23,21 +23,6 @@ User has to be able to:
 * Remove clients from groups
 * Move clients between groups
 
-### 3. CATEGORY
-User has to be able to:
-* Create a new category
-* Remove a category
-* Search for test categories
-* Move tests between categories
-* Order tests in a category
-
-### 4. DIVIDER
-User has to be able to:
-* Create a divider
-* Remove a divider
-* Move tests into a divider
-* Remove tests from a divider
-
 ### 5. PRESET
 User has to be able to:
 * Create a new preset
