@@ -3,6 +3,7 @@
     * In ClientActivity when floating button is pressed and screen is dimmed,
     user can still press on other elements.
     * After adding a new test - doesn't display correct tests.
+    * TestActivity does not display tests that have same appraisalID
 
 * Not working:
 
