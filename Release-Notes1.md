@@ -4,6 +4,8 @@
     user can still press on other elements.
     * After adding a new test - doesn't display correct tests.
     * TestActivity does not display tests that have same appraisalID
+    * In Clint view, on tablet, the search bar after pressing search button does not fit to the screen correctly.
+
 
 * Not working:
 
