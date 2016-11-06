@@ -3,7 +3,6 @@
 [C. Viewing a test result](#c-viewing-a-test-result)  
 [D. Evaluating a test result](#d-evaluating-a-test-result)  
 [E. Ordering a test in a category](#e-ordering-a-test-in-a-category)  
-[F. Moving a test to another category](#f-moving-a-test-to-another-category)  
 
 --
 
