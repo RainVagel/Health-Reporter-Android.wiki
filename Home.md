@@ -28,5 +28,5 @@
     * [[Release Notes| Release Notes1]]
 
 * 3rd iteration `Deadline 7th November`
-    *[[Release Notes | Release Notes1]]
+    * [[Release Notes | Release Notes1]]
 * 4th iteration `Deadline 5th December`
