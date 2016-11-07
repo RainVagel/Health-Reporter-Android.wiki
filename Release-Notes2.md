@@ -2,6 +2,8 @@
 
     * Category scores are static.
     * Due to the way that the current system for adding new clients and groups is added, one can not create more than one new client or group. This will change in the production version where all of the IDs will be UUIDs that are generated. Right now for ease of mocking the data, they are handled as integers.
+    * In InsertClientActivity, EditClientActivity when new date is picked from the calendar, the textView with month is incorrect
+
 
 
 * Not working:
