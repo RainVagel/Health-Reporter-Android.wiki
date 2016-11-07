@@ -5,6 +5,7 @@
     * [[Third meeting|Third client meeting]] `19.09.2016`
     * [[Fourth meeting|Fourth client meeting]] `06.10.2016`
     * [[Fifth meeting|Fifth client meeting]] `06.10.2016`
+    * [[Sixth meeting|Sixth client meeting]] `13.10.2016`
 * Team meetings
     * [[First meeting|First team meeting]] `07.09.2016`
 
