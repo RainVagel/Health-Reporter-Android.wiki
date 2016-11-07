@@ -9,7 +9,8 @@
 
 * Not working:
 
-    * 
+    * All tests except (*) that are commented out are running locally but somehow don't always pass in Greenhouse
+    * (*) including testAddingNewClient, orderByFirstNameTest, orderByLastNameTest, checkTestCategories, testEditingClient, checkIfCorrectDateIsDisplayed in EditClientTest, due to bug when picking date from calendar
 
 * Working:
 
