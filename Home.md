@@ -28,6 +28,7 @@
     * [[Release Notes| Release Notes1]]
 
 * 3rd iteration `Deadline 7th November`
+    * NB: Before installing this version, please uninstall the last one.
     * [[Release Notes | Release Notes2]]
     * [[Scope|Scope]]
 * 4th iteration `Deadline 5th December`
