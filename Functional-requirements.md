@@ -45,6 +45,3 @@ User has to be able to:
 User has to be able to:
 * View their general appraisal results
 * View their detailed appraisal results
-
-### 7. SYNCHRONIZATION
-The application must be able to synchronize with a central database over an internet connection. The synchronization        time will be chosen by our client. When something is synchronized, it must store a timestamp in a table which states when it was last synchronized. The local database can be modified without an internet connection.
