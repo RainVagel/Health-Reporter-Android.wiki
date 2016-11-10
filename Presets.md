@@ -2,7 +2,7 @@
 
 --
 
-#### A. Searching for a preset
+#### A. Searching for a preset &nbsp;&nbsp;&nbsp;&nbsp; `not yet implemented`
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective** - Finding a preset matching search parameters.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor** - User
