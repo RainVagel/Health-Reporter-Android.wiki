@@ -6,7 +6,7 @@
 
 --
 
-#### A. Inserting a new test result
+#### A. Inserting a new test result &nbsp;&nbsp;&nbsp;&nbsp; `not yet implemented`
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective**  - Entering a new test result under a client.
 
@@ -30,7 +30,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2. User presses on desired client.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3. In the categories activity user presses the add button.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3. On the new screen user presses the add button in the south-west corner.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4. User enters Appraiser and then selects the test.
 
@@ -95,7 +95,7 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3. Client presses on test name to see current and previous results. 
 ___
 
-#### D. Evaluating a test result  
+#### D. Evaluating a test result &nbsp;&nbsp;&nbsp;&nbsp; `not yet implemented`
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective**  - Give worded description of a test result.
 
