@@ -24,22 +24,26 @@
 
 1. User goes to the main screen.
 
-2. Opens the groups view.
+2. Taps on the 'GROUPS' tab.
 
 3. User taps the "+" icon on the bottom right corner of the screen.
 
-4. User enters the group name and selects desired clients to be added to the group.
+4. Screen with a list of groups appears.
 
-5. User presses "Done" and group is created with said clients and name.
+5. User taps the "+" icon on the bottom right corner of the screen.
+
+6. User enters the group name (and selects desired clients to be added to the group `not yet implemented`)
+
+7. User presses "Add group" button and group is created (with said clients and name).
 ___
  
-#### B. Modifying a client group
+#### B. Modifying a client group &nbsp;&nbsp;&nbsp;&nbsp; `not yet implemented`
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective** - Editing a client group.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor** - User
   
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions** - User is logged in and has atleast one existing client group.
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions** - User is logged in and has at least one existing client group.
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Input** - Client group
  
@@ -62,7 +66,7 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5. User presses "Done" button after appropriate changes have been done.
 ___
 
-#### C. Removing a client group
+#### C. Removing a client group &nbsp;&nbsp;&nbsp;&nbsp; `not yet implemented`
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective** - Removing a client group.
 
@@ -87,7 +91,7 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5. User presses "Yes" button on the confirm window.
 
 ___
-#### D. Moving client into a group
+#### D. Moving client into a group &nbsp;&nbsp;&nbsp;&nbsp; `not yet implemented`
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective** - Adding a client to a group.
 
@@ -118,7 +122,7 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6. User selects client(s) to be added and presses Done.
 
 ___
-#### E. Removing client from a group
+#### E. Removing client from a group &nbsp;&nbsp;&nbsp;&nbsp; `not yet implemented`
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective** - Removing a client from a group
 
@@ -152,7 +156,7 @@ ___
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor** - User
   
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions** - User is logged in and has atleast one existing group.
+&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions** - User is logged in and has at least one existing group.
  
 &nbsp;&nbsp;&nbsp;&nbsp;**Input** - Search parameters
  
@@ -160,11 +164,15 @@ ___
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. User goes to the main screen and Groups view.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. User goes to the main screen.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. User presses on the search bar which is above the Groups list.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. User presses on the 'GROUPS' tab.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. User types the search parameters in the search bar.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. User presses on the search bar which is above the groups' list.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4. Groups which match the parameters are displayed.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4. User types the search parameters in the search bar and presses search button on keyboard.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5. Groups which match the parameters are displayed.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6. User can press on the searchable group for further activities.  
 
