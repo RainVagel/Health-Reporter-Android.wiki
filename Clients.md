@@ -9,7 +9,7 @@
 --
 
 
-#### A. Creating a new client
+#### A. Creating a new client &nbsp;&nbsp;&nbsp;&nbsp; `currently possible to add only one new client`
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective**  - Create a new client.
 
