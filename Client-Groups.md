@@ -8,7 +8,7 @@
 --
 
 
-#### A. Creating a new client group
+#### A. Creating a new client group &nbsp;&nbsp;&nbsp;&nbsp; `currently possible to add only one group`
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective** - Create a new client group.
 
