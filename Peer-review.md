@@ -1,0 +1,12 @@
+Peer-Review - Üleeestiline atesteeritud ja kutseliste giidide andmebaas
+
+1) Code review  
+After analyzing the code we came to conclusion, that most of the code looks very clean and is well structured. However we had an issue with the low number of comments. Most of the java files were short and comments are not so necessary but for example the AppController.java file is 400 lines long and basically zero comments. So in conclusion generally we approve the style of the code.  
+
+2) Installation test  
+We tried to ... 
+
+3) Acceptance test  	
+*	 We found a bug, where after registering new user and giving it permission to make new questions, then the site said that we dont have privileges. However if the user logs out and in again the issue is gone. 
+*	The second that we found is that, when user is taking an exam it shows all the questions at the same time, although in the functional requirements it is written that questions are shown one at a time.
+*	Third bug we found is that, exam questions should have a certain amount of time for the examinee to answer, but the time limit does not exist.
