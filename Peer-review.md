@@ -1,4 +1,4 @@
-Peer-Review - Üleeestiline atesteeritud ja kutseliste giidide andmebaas
+Peer review for Üleeestiline atesteeritud ja kutseliste giidide andmebaas project
 
 **Code review**  
 After analyzing the code we came to conclusion, that most of the code looks very clean and is well structured. However we had an issue with the low number of comments. Most of the java files were short and comments are not so necessary but for example the AppController.java file is 400 lines long and basically zero comments. So in conclusion generally we approve the style of the code.  
