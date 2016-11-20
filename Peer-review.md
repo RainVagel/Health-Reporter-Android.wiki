@@ -6,7 +6,7 @@ After analyzing the code we came to conclusion, that most of the code looks very
 **Installation test**  
 Three of us tried to follow the instructions in README file to get the app running and we ran into the same error message:
 'Connector configured to listen on port 8080 failed to start.'
-However, ...
+However, one of our team members was able to start in through the steps written in the README without any problems at all. This was done on a Macbook.
 
 
 **Acceptance test**  
