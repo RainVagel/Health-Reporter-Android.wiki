@@ -5,7 +5,8 @@ After analyzing the code we came to conclusion, that most of the code looks very
 
 **Installation test**  
 Three of us tried to follow the instructions in README file to get the app running and we ran into the same error message:
-`picture of the error?`
+'Connector configured to listen on port 8080 failed to start.'
+However, ...
 
 
 **Acceptance test**  
