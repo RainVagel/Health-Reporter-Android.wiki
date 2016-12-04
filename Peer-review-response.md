@@ -22,6 +22,6 @@ Our peers expressed their concerns about several things but all of them have bee
 
 ## Other
 
-* Our peers pointed out that the minimum SDK needed to run our app was not mentioned anywhere. An appropriate note was put in the Getting the App page in our Wiki.
+* Our peers pointed out that the minimum SDK needed to run our app was not mentioned anywhere. An appropriate note was put in the ["Getting the App"](https://github.com/RainVagel/Health-Reporter-Android/wiki/Getting-the-App) page in our Wiki.
 
 * One requirement was not verified, namely the one that says "User has to be able to change test results". As noted before in this response, it is now fixed. 
