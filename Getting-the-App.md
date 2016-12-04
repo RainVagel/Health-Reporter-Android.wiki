@@ -5,3 +5,5 @@ The APK file can be taken from our GreenhouseCI page or downloaded from here: [D
 If you want to build the application through the command line, you can move to the projects folder and run ./gradlew assemble. This will build the project.
 
 Alternatively you can clone the repository, open it with Android Studio and then either run it on the emulator or on your phone. If you haven't ran anything through Android Studio with the emulator before, then first create a new one. You can find more specific instructions here: [android developer](https://developer.android.com/training/basics/firstapp/running-app.html)
+
+**PS: Current version supports upwards from SDK version 24.**
