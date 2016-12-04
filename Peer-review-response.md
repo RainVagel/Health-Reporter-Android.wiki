@@ -2,3 +2,17 @@
 
 This is a response to the [peer review](https://github.com/health-reporter/health-reporter/wiki/Peer-review#bugs-and-ux) that Health Reporter Windows team did. 
 
+## Code quality
+
+Our peers expressed their concerns about several things but all of them have been fixed for the fourth iteration.
+
+* While our code during the time of the peer review included a lot of code that had been commented out and/or unused variables still existed, currently most if not all comments should be descriptions of the code's purpose and function. In regards to the redundancy of test files, our release notes mentioned that some tests were non-functional because of a bug and are now fixed.
+
+* We agree with the argument that InsertGroupActivity2 is not a good name but the name served our purposes until we decided which one we kept since InsertGroupActivity and InsertGroupActivity2 had some acute differences.
+
+* Log messages using Estonian have been translated or removed.
+
+## Bugs and UX
+
+
+
