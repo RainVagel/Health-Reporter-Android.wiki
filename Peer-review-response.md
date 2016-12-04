@@ -16,7 +16,7 @@ Our peers expressed their concerns about several things but all of them have bee
 
 * Search functionality still has said bug.
 
-* Workflow in the Clients and Groups view was agreed upon with the client and did not need to be altered. In regards to the workflow in some views was questionable at best at times. This has also been corrected in the Test Result view.
+* Workflow in the Clients and Groups view was agreed upon with the client and did not need to be altered. In regards to the workflow being questionable in some views at best at times. This has also been corrected in the Test Result view.
 
 * Test result view had a lot of issues after the third iteration but for this iteration every problem mentioned  by our peers have been fixed and additional functionality has been added. Namely the user can now see the history of the tests and view a detailed test result. 
 
