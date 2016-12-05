@@ -18,7 +18,7 @@
     * Fixed date entry
     * Added several (unit) tests  
     * More consistent UI
-    * When updating the test result, previous results are displayed    
+    *  Previous test results are displayed when clicked on the test. 
     * When test result are updated, pressing 'back' button leads to test categories view  
     * No more commented out code, all tests are passing  
     * When pressing '+' button in the main screen, appropriate toolbar title ('Add client or group') is displayed to make it clear as what the button is supposed to do  
