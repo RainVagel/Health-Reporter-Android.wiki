@@ -2,7 +2,8 @@
 * User - Health professional. Somebody who takes and performs tests on his/her patient and then records them with the Health Reporter system.
 * Client - Health professional's patient/client. Can see tests about himself only in read-only mode.
 * Preset - A collection of tests that the user can apply to a client.
-* Divider - A sub-category. It's goal is to decrease clutter and keep tests within a category ordered with a minimalistic touch.
+* Divider - A sub-category. It's goal is to decrease clutter and keep tests within a category ordered with a minimalistic touch.  
+* Step - moving from one screen to another  
 
 ### CLIENT
 User has to be able to:
