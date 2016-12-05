@@ -27,9 +27,6 @@ User has to be able to:
 *  Create a new category within 4 steps.
 *  Remove category within 3 steps.
 
-### DIVIDER
-User has to be able to:
-* Create a new divider within 4 steps.
 
 ### FORMULA
 User has to be able to:
