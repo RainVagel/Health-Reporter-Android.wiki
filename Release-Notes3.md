@@ -3,6 +3,7 @@
     * Sometimes when you go from the TestActivity to the CategoriesActivity, it will not load the categories.
     * Pressing on a preset while adding them will pop the toast "TODO:Not implemented"
     * App crashes when adding either presets or tests to clients
+    * When adding a new test result, will not show it with the actual old data.
 
 
 * Not working:
