@@ -13,13 +13,4 @@ User has to be able to:
 ### CLIENT GROUP
 User has to be able to:
 *  Create a new client group within 4 steps.
-*  Remove client groups within 3 steps.
-*  Modify client groups within 3 steps.
-
-
-### CATEGORY
-User has to be able to:
-*  Create a new category within 4 steps.
-*  Remove category within 3 steps.
-
 
