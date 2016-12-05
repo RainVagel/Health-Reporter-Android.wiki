@@ -17,7 +17,6 @@ User has to be able to:
 ### 2. CLIENT GROUP
 User has to be able to:
 * Create a new client group
-* Remove a client group
 * Search for client groups
 * Move clients into groups
 * Remove clients from groups
@@ -25,7 +24,7 @@ User has to be able to:
 
 ### 3. PRESET
 User has to be able to:
-* Search for a preset
+* Add a preset to a client.
 
 
 ### 4. TEST RESULT
@@ -38,7 +37,6 @@ User has to be able to:
 
 ### 5. TEST
 User has to be able to:
-* Search for tests
 * Add a test to a client
 
 ### 6. APPRAISAL RESULT
