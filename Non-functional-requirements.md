@@ -26,3 +26,10 @@ User has to be able to:
 *  View a test result in 4 steps.
 *  Evaluate a test result in 4 steps.
 
+### CATEGORIES
+User has to be able to:
+*  Add a category with tests to a client in 3 steps.
+
+### PRESETS
+User has to be able to:
+*  Add a category with selected presets to a client in 3 steps.
