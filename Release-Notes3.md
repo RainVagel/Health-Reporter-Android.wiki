@@ -21,7 +21,8 @@
     * When updating the test result, previous results are displayed    
     * When test result are updated, pressing 'back' button leads to test categories view  
     * No more commented out code, all tests are passing  
-    * When pressing '+' button in the main screen, appropriate toolbar title ('Add client or group') is displayed to make it clear as what the button is supposed to do
+    * When pressing '+' button in the main screen, appropriate toolbar title ('Add client or group') is displayed to make it clear as what the button is supposed to do  
+    * All tags are in English   
 
 * Non-functional requirements can be found [here](https://github.com/RainVagel/Health-Reporter-Android/wiki/Non-functional-requirements). They work as intended and meet the requirements.
     
