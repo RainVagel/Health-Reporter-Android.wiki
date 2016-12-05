@@ -1,4 +1,4 @@
-[A. Searching for a preset](#a-searching-for-a-preset)  
+[A. Adding a preset with tests to a client](#a-adding-a-preset-with-tests-to-a-client)  
 
 --
 
