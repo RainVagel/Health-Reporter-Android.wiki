@@ -1,9 +1,7 @@
 [A. Creating a new client group](#a-creating-a-new-client-group)  
-[B. Modifying a client group](#b-modifying-a-client-group)  
-[C. Removing a client group](#c-removing-a-client-group)  
-[D. Moving client into a group](#d-moving-client-into-a-group)    
-[E. Removing client from a group](#e-removing-client-from-a-group)  
-[F. Searching for a client group](#f-searching-for-a-client-group)  
+[B. Moving client into a group](#d-moving-client-into-a-group)    
+[C. Removing client from a group](#e-removing-client-from-a-group)  
+[D. Searching for a client group](#f-searching-for-a-client-group)  
 
 --
 
@@ -36,62 +34,7 @@
 
 7. User presses "Add group" button and group is created (with said clients and name).
 ___
- 
-#### B. Modifying a client group &nbsp;&nbsp;&nbsp;&nbsp; `not yet implemented`
-
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective** - Editing a client group.
-
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor** - User
-  
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions** - User is logged in and has at least one existing client group.
- 
-&nbsp;&nbsp;&nbsp;&nbsp;**Input** - Client group
- 
-&nbsp;&nbsp;&nbsp;&nbsp;**Output**  
-
-1. Client group has been changed
-
-2. Client group size has increased/decreased.
-
-&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**  
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. User navigates to the main screen and Groups view.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. User finds the group that (s)he wishes to modify.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. User makes a long press on the Group name and a pop-up window appears.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4. User changes name of the group and/or members of the group.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5. User presses "Done" button after appropriate changes have been done.
-___
-
-#### C. Removing a client group &nbsp;&nbsp;&nbsp;&nbsp; `not yet implemented`
-
-&nbsp;&nbsp;&nbsp;&nbsp;**Objective** - Removing a client group.
-
-&nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor** - User
-  
-&nbsp;&nbsp;&nbsp;&nbsp;**Preconditions** - User is logged in and has atleast one existing group.
- 
-&nbsp;&nbsp;&nbsp;&nbsp;**Input** - Group
- 
-&nbsp;&nbsp;&nbsp;&nbsp;**Output** -  Number of client groups has decreased by one.
-
-&nbsp;&nbsp;&nbsp;&nbsp;**Main success scenario**    
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. User navigates to the main screen and Groups view.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. User finds the group that (s)he wishes to delete.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. User makes a long press on the Group name and a pop-up window appears.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4. User presses Delete in the pop-up window.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5. User presses "Yes" button on the confirm window.
-
-___
-#### D. Moving client into a group &nbsp;&nbsp;&nbsp;&nbsp; `not yet implemented`
+#### B. Moving client into a group &nbsp;&nbsp;&nbsp;&nbsp; `not yet implemented`
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective** - Adding a client to a group.
 
@@ -122,7 +65,7 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6. User selects client(s) to be added and presses Done.
 
 ___
-#### E. Removing client from a group &nbsp;&nbsp;&nbsp;&nbsp; `not yet implemented`
+#### C. Removing client from a group &nbsp;&nbsp;&nbsp;&nbsp; `not yet implemented`
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective** - Removing a client from a group
 
@@ -150,7 +93,7 @@ ___
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7. User confirms.
 ___
-#### F. Searching for a client group
+#### D. Searching for a client group
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective** - Finding a desired group in a list of groups. 
 
