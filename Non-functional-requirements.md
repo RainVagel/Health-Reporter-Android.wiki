@@ -32,4 +32,4 @@ User has to be able to:
 
 ### PRESETS
 User has to be able to:
-*  Add a category with selected presets to a client in 3 steps.
+*  Add  selected presets to a client in 3 steps.
