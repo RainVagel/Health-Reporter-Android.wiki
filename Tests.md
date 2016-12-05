@@ -2,12 +2,10 @@
 [B. Changing a test result](#b-changing-a-test-result)   
 [C. Viewing a test result](#c-viewing-a-test-result)  
 [D. Evaluating a test result](#d-evaluating-a-test-result)  
-[E. Ordering a test in a category](#e-ordering-a-test-in-a-category)  
 
 --
 
-#### A. Inserting a new test result &nbsp;&nbsp;&nbsp;&nbsp; `not yet implemented`
-
+#### A. Inserting a new test result 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective**  - Entering a new test result under a client.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  - User
@@ -95,8 +93,7 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3. Client presses on test name to see current and previous results. 
 ___
 
-#### D. Evaluating a test result &nbsp;&nbsp;&nbsp;&nbsp; `not yet implemented`
-
+#### D. Evaluating a test result 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective**  - Give worded description of a test result.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Primary Actor**  - User
