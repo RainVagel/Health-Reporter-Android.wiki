@@ -34,7 +34,7 @@
 
 7. User presses "Add group" button and group is created (with said clients and name).
 ___
-#### B. Moving client into a group &nbsp;&nbsp;&nbsp;&nbsp; 
+#### B. Moving client into a group
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective** - Adding a client to a group.
 
@@ -65,7 +65,7 @@ ___
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6. User selects client(s) to be added and presses Done.
 
 ___
-#### C. Removing client from a group &nbsp;&nbsp;&nbsp;&nbsp; 
+#### C. Removing client from a group
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Objective** - Removing a client from a group
 
