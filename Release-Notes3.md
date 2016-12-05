@@ -17,6 +17,7 @@
     * User can view detailed appraisal results
     * Fully functional test results adding and editing
     * Fixed date entry
+    * Added several (unit) tests  
     * More consistent UI
     * When updating the test result, previous results are displayed    
     * When test result are updated, pressing 'back' button leads to test categories view  
