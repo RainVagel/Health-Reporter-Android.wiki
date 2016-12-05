@@ -27,4 +27,6 @@
     * If no appraiser is selected, it will automatically select the last used appraiser ID.
 
 * Non-functional requirements can be found [here](https://github.com/RainVagel/Health-Reporter-Android/wiki/Non-functional-requirements). They work as intended and meet the requirements.
+
+* Please note that for some reason merging the development branch into the master branch caused 4 tests to fail. However no tests failed before on our computers and neither did they fail in Greenhouse on the development branch or on the pull request between the master and development branches. We are unsure what caused this.
     
