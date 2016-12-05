@@ -10,7 +10,7 @@
 * Changes:
 
     * In ClientActivity, the user can change the appraiser when opening the settings menu.
-    * User can now create new appraisers
+    * User can now choose and create new appraisers
     * Formulas are evaluated
     * Category scores are evaluated correctly
     * User can view test history
