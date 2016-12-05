@@ -1,7 +1,7 @@
 [A. Creating a new client group](#a-creating-a-new-client-group)  
-[B. Moving client into a group](#d-moving-client-into-a-group)    
-[C. Removing client from a group](#e-removing-client-from-a-group)  
-[D. Searching for a client group](#f-searching-for-a-client-group)  
+[B. Moving client into a group](#b-moving-client-into-a-group)    
+[C. Removing client from a group](#c-removing-client-from-a-group)  
+[D. Searching for a client group](#d-searching-for-a-client-group)  
 
 --
 
