@@ -10,11 +10,11 @@ Our 4th iteration was by far the most productive and here we were the most profi
 
 What were changed in the design:
 
-    * The client took out a lot of functionality from the application at the end of the 1st iteration. This made our application simpler and more targeted towards monitoring and light-weight data entry duties.
+* The client took out a lot of functionality from the application at the end of the 1st iteration. This made our application simpler and more targeted towards monitoring and light-weight data entry duties.
 
-    * Originally the application should have graphed the different test results. However it was removed due to fears that it would crowd the application too much and having it in another window would not be easy enough for the client to use. This was changed somewhere around the 2nd iteration.
+* Originally the application should have graphed the different test results. However it was removed due to fears that it would crowd the application too much and having it in another window would not be easy enough for the client to use. This was changed somewhere around the 2nd iteration.
 
 Customer's opinion:
 Our customer at the beginning expected more because previously the teams that have worked for him have always had at least one professional developer who is already proficient in the technology required for the project. However he is pleased with our final work taking into account the fact that we had no prior experience with the Android platform.
 
-This project is a small part of a much bigger project and our client has said that he would like to use at least a small part of our application in the final product, however he will not be using it in it's full extent.
+This project is a small part of a much bigger project, however our client has said that our work will not be used in the final product and that he attends this course mainly to learn how to work in a team.
